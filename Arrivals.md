@@ -2,3 +2,4 @@ Are you looking to share a ride? Travel by train together? Share your arrival de
 
 Name              | Travelling by | Time of arrival     | Comments
 ------------------|--------------|---------------------|-----------------------
+_who_ | _how_ | _when_ | _comment_
