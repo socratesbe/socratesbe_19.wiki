@@ -10,7 +10,7 @@ Help us organize and make the best out of SoCraTes Belgium 2019!
 
 ### Conference
 * **Hashtag:** [#socratesBE19](https://twitter.com/hashtag/socratesBE19) (case-insensitive)
-* **[Code of Conduct](http://socratesbe.org/#codeofconduct)**
+* **[Code of Conduct](http://socratesbe.org/#coc)**
 * **[Sessions / openspaceorg](https://openspaceorg.github.io/)**
 * **[[Session incubation]]:** share topics that you want to talk about, sessions you want to give, ...
 
