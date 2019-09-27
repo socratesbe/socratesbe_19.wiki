@@ -16,16 +16,16 @@ In this session we will be working on some amazing things. And talking a lot. Yo
 
 We spend a lot of time using computers, so investing in some decent peripherals might be a good idea. The best way to find out what suits you is trying things out.
 
-So, I'll be bringing some hardware to try out.  
-Likely:
-- keyboard switch tester (try different styles/brands)
-- keyboard.io Model 01
-- ergodox-ez (hopefully with keycaps by then)
-- Sony WH-1000XM3 
-- Sony WF-1000XM3
-- MX Master 2s 
-
-Feel free to bring your own daily drivers or specials
+So, I'll be bringing some hardware to try out. Feel free to complete this list with whatever you might bring.
+- [Wouter](https://twitter.com/ridingwolf)
+  - [keyboard switch tester](https://kbdfans.com/collections/switches-tester/products/kbdfans-72-switches-tester-all-in-one) (try different styles/brands)
+  - [keyboard.io Model 01](keyboard.io)
+  - [ergodox-ez](https://ergodox-ez.com/) (hopefully with keycaps by then)
+  - [Sony WH-1000XM3](https://www.sony.com/electronics/headband-headphones/wh-1000xm3)
+  - [Sony WF-1000XM3](https://www.sony.com/electronics/truly-wireless/wf-1000xm3)
+  - Logitech MX Master 2s 
+- [Annick](https://twitter.com/zomermaantje)
+  - [CTRL keyboard](https://drop.com/buy/massdrop-ctrl-mechanical-keyboard)
 
 **Interested:** [Bernard](https://twitter.com/jawndotnet)
 
