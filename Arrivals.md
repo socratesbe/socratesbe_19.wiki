@@ -5,4 +5,4 @@ Name              | Travelling by | From               | Time of departure | Com
 Wouter [@ridingwolf](twitter.com/ridingwolf) | Car | Brussels airport | 17:30 | 3 spaces (Aki + Friend, Annick), if needed we can split into 2 cars.
 Nelis [@nelisboucke](twitter.com/nelisboucke) | Car | Open for suggestions | | Matteo + 2 open spaces for now
 Anita |[@anitacode](twitter.com/anitacode) | Car | Brussels Midi station | 16:30 | 3 open spaces for now
-_who_ | _how_ | _when_ | _comment_
+_who_ | _how_ | _where_ | _when_ | _comment_
