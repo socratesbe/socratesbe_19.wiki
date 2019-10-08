@@ -22,6 +22,6 @@ Help us organize and make the best out of SoCraTes Belgium 2019!
 * **[[Departures]]:** share a taxi or car on your way back from the conference.
 
 ### FAQ
-- [Can I join with my family?](Families)?
+- [Can I join with my family?](Families)
 - [[Nutritional restrictions]] 
 
