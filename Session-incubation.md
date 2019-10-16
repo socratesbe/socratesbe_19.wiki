@@ -30,3 +30,13 @@ So, I'll be bringing some hardware to try out. Feel free to complete this list w
 **Interested:** [Bernard](https://twitter.com/jawndotnet)
 
 ---
+
+### Wardley Maps 
+
+*Hosted by [Jeroen Tiebout](https://twitter.com/jeroentbt) and [Bernard Vander Beken](https://twitter.com/jawndotnet)*
+
+In this session we will use Mob mapping to get familiar with Wardley Maps. No previous knowledge is needed.
+
+**Interested:** [A Pretty Cool Person](https://twitter.com/aprettycoolperson), [And Another](https://twitter.com/andanother), …
+
+---
