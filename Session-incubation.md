@@ -21,6 +21,7 @@ So, I'll be bringing some hardware to try out. Feel free to complete this list w
   - [keyboard switch tester](https://kbdfans.com/collections/switches-tester/products/kbdfans-72-switches-tester-all-in-one) (try different styles/brands)
   - [keyboard.io Model 01](keyboard.io)
   - [ergodox-ez](https://ergodox-ez.com/) (hopefully with keycaps by then)
+  - [ALT keyboard](https://drop.com/buy/massdrop-alt-mechanical-keyboard)
   - [Sony WH-1000XM3](https://www.sony.com/electronics/headband-headphones/wh-1000xm3)
   - [Sony WF-1000XM3](https://www.sony.com/electronics/truly-wireless/wf-1000xm3)
   - Logitech MX Master 2s 
