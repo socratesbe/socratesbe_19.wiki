@@ -22,6 +22,7 @@ So, I'll be bringing some hardware to try out. Feel free to complete this list w
   - [keyboard.io Model 01](keyboard.io)
   - [ergodox-ez](https://ergodox-ez.com/) (hopefully with keycaps by then)
   - [ALT keyboard](https://drop.com/buy/massdrop-alt-mechanical-keyboard)
+  - [X-bows](https://x-bows.com/products/coming-soonx-bows-knight-ergonomic-mechanical-keyboard-with-magnetic-number-pad) with detachable numpad
   - [Sony WH-1000XM3](https://www.sony.com/electronics/headband-headphones/wh-1000xm3)
   - [Sony WF-1000XM3](https://www.sony.com/electronics/truly-wireless/wf-1000xm3)
   - Logitech MX Master 2s 
