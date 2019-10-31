@@ -39,7 +39,7 @@ So, I'll be bringing some hardware to try out. Feel free to complete this list w
 
 In this session we will use Mob mapping to get familiar with Wardley Maps. No previous knowledge is needed.
 
-**Interested:** [A Pretty Cool Person](https://twitter.com/aprettycoolperson), [And Another](https://twitter.com/andanother), …
+**Interested:** [Michel Daviot](https://twitter.com/tyrcho), [And Another](https://twitter.com/andanother), …
 
 ---
 
