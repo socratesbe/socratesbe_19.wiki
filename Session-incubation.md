@@ -42,3 +42,23 @@ In this session we will use Mob mapping to get familiar with Wardley Maps. No pr
 **Interested:** [A Pretty Cool Person](https://twitter.com/aprettycoolperson), [And Another](https://twitter.com/andanother), …
 
 ---
+
+### Approval testing
+
+*Hosted by [Michel Daviot](https://twitter.com/tyrcho) - first timer*
+
+We love tests. They provide quick feedback when we broke code.
+But we also hate writing and maintaining complex assertions. Especially on legacy code.
+
+[Approval tests](https://approvaltests.com/) replace this burden with your favorite diff tool. And the tests are then run as usual on your workstation or in the CI.
+
+I think this trick deserves to be better known, it can save a lot of time.
+
+I got hooked to the concept by [Falco](https://twitter.com/LlewellynFalco) 2 years ago.
+At the time the [Java library](https://github.com/approvals/ApprovalTests.Java) was not really maintained so I started an [alternative one](https://github.com/WriteThemFirst/approvals-java) which is now used daily in my team.
+
+* never used approval testing ? we could start with a demo.
+* already use it? we could share practical tips and [recent additions](https://github.com/WriteThemFirst/approvals-java/releases), identify shortcomings in the tooling ...
+* maintaining the libraries: we could join forces ! (I already [tried](https://github.com/approvals/ApprovalTests.Java/pull/35) 2 years ago)
+
+**Interested:** [A Pretty Cool Person](https://twitter.com/aprettycoolperson), [And Another](https://twitter.com/andanother), …
