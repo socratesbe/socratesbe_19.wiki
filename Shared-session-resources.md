@@ -1,7 +1,7 @@
 Add any resources that you want to share about one of the session at SoCraTes Belgium 2019 below. Please add some searchable keywords. This page was initially filled with content from the Slack channel. I've tried to group them somewhat if I felt things were related. I've skipped things that seemed like banter, very specific to single people, or hard to port over (mostly, pdf's directly uploaded in Slack). Add, group and restructure as needed!
 
 # Marketplace (pics by Anita)
-![Friday morning](https://user-images.githubusercontent.com/23488/69093718-4dab7d80-0a4f-11ea-99e9-062d8e3de91b.png)
+![Friday morning](https://user-images.githubusercontent.com/23488/69094014-e641fd80-0a4f-11ea-9e6e-3e0c65f1a478.jpg)
 ![Friday afternoon](https://user-images.githubusercontent.com/23488/69094017-e641fd80-0a4f-11ea-95d1-d078e0ba4dd6.jpg)
 ![Saturday morning](https://user-images.githubusercontent.com/23488/69094018-e641fd80-0a4f-11ea-8aa4-3c31cb0b34a6.jpg)
 ![Saturday afternoon](https://user-images.githubusercontent.com/23488/69094019-e6da9400-0a4f-11ea-9b66-a573348281cd.jpg)
