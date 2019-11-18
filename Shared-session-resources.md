@@ -1,6 +1,10 @@
 Add any resources that you want to share about one of the session at SoCraTes Belgium 2019 below. Please add some searchable keywords. This page was initially filled with content from the Slack channel. I've tried to group them somewhat if I felt things were related. I've skipped things that seemed like banter, very specific to single people, or hard to port over (mostly, pdf's directly uploaded in Slack). Add, group and restructure as needed!
 
-(TODO: Marketplace pictures)
+# Marketplace (pics by Anita)
+![Friday morning](https://user-images.githubusercontent.com/23488/69093718-4dab7d80-0a4f-11ea-99e9-062d8e3de91b.png)
+![Friday afternoon](https://user-images.githubusercontent.com/23488/69094017-e641fd80-0a4f-11ea-95d1-d078e0ba4dd6.jpg)
+![Saturday morning](https://user-images.githubusercontent.com/23488/69094018-e641fd80-0a4f-11ea-8aa4-3c31cb0b34a6.jpg)
+![Saturday afternoon](https://user-images.githubusercontent.com/23488/69094019-e6da9400-0a4f-11ea-9b66-a573348281cd.jpg)
 
 # Kata bootstrap project
 https://github.com/swkBerlin/kata-bootstraps
@@ -69,6 +73,10 @@ Playground: https://playground.tensorflow.org/#activation=tanh&batchSize=10&data
 # Connascence kata
 https://github.com/rinkkasatiainen/connascence-tictactoe
 
+# New Starter on a Dev Team
+![](https://user-images.githubusercontent.com/23488/69094020-e6da9400-0a4f-11ea-9cfd-64081b88f2c0.jpg)
+![](https://user-images.githubusercontent.com/23488/69094023-e6da9400-0a4f-11ea-9494-78f2a9306e13.jpg)
+
 # Java refactoring
 https://cs.chromium.org/chromium/src/chrome/android/java/src/org/chromium/chrome/browser/preferences/website/SiteSettingsPreferences.java
 
@@ -117,7 +125,7 @@ https://en.m.wikipedia.org/wiki/Particle_filter
 
 Matthew's lightning talk: https://www.goodreads.com/book/show/4703581-the-city-the-city, https://www.cafeoto.co.uk/
 
-(TODO: see if we can get Tjen's six aspects of empathy picture in here)
+Tjen's notes of six aspects of empathy: ![](https://user-images.githubusercontent.com/23488/69094024-e7732a80-0a4f-11ea-8b30-b9629173d2af.jpg)
 
 Bruno's GoL in functional Python: https://gist.github.com/BLannoo/fdc15021f80b0e5cf7991bd4663de9a8
 
