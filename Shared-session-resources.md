@@ -98,7 +98,8 @@ Tjen on Slack
 # Functional web app in node.js
 Repo, includes Aki's slides: https://github.com/rinkkasatiainen/functional-web-app-nodejs
 
-(TODO: get Pedro's Technical coaching session order of sessions slide in here)
+# Technical coaching
+![](https://user-images.githubusercontent.com/23488/69093718-4dab7d80-0a4f-11ea-99e9-062d8e3de91b.png)
 
 # Parser Combinators
 https://github.com/turanct/parser-combinators-from-scratch
