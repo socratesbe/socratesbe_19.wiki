@@ -80,9 +80,6 @@ https://github.com/rinkkasatiainen/connascence-tictactoe
 # Java refactoring
 https://cs.chromium.org/chromium/src/chrome/android/java/src/org/chromium/chrome/browser/preferences/website/SiteSettingsPreferences.java
 
-# Polymorphic variants in F# (cool - what discussion did this come from?)
-https://github.com/fsharp/fslang-suggestions/issues/40
-
 # Behavioral code analysis
 codescene.io
 
@@ -151,6 +148,9 @@ Thomas on Slack:
 > [T]he reason that OCaml allowed the extra polymorphic variants in the implementation is because the implementation is not tightly coupled to the interface. The implementation could also implement a different interface and then the extra polymorphic variant could be used there.
 
 > To have it verified in the implementation as well, you have to annotate the function like I've done in the example link
+
+## Polymorphic variants in F#
+Not (yet?) possible see: https://github.com/fsharp/fslang-suggestions/issues/40
 
 # Monads / monoids
 Video "The Functional Programmer's Toolkit - Scott Wlaschin": https://www.youtube.com/watch?v=Nrp_LZ-XGsY
